@@ -1,0 +1,17 @@
+{
+  "workspace_name": "delta-luau-desktop",
+  "luau_version": "0.654",
+  "editor": {
+    "theme": "slate-dark",
+    "tab_size": 2,
+    "auto_save": true
+  },
+  "sync_folders": ["modules", "themes", "backups", "presets"],
+  "profiles": [
+    { "id": "camera-rig", "entry": "modules/camera_rig.luau" },
+    { "id": "ui-theme", "entry": "modules/ui_theme.luau" },
+    { "id": "frame-meter", "entry": "modules/frame_meter.luau" },
+    { "id": "workspace-backup", "entry": "modules/workspace_backup.luau" }
+  ],
+  "sha256_verify": true
+}
